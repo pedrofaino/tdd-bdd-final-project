@@ -167,6 +167,11 @@ class TestProductRoutes(TestCase):
     # ADD YOUR TEST CASES HERE
     #
 
+    def test_get_product(self):
+        """It should Get a single Product"""
+        test_product = self._create_products(1)[0]
+        
+
     ######################################################################
     # Utility functions
     ######################################################################
